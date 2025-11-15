@@ -1,0 +1,54 @@
+project/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py                 # FastAPI app ve router'ların kayıt edildiği yer
+│   │
+│   ├── api/
+│   │   ├── __init__.py
+│   │   ├── deps.py            # Dependency injection (get_current_user vs.)
+│   │   └── v1/
+│   │       ├── __init__.py
+│   │       ├── endpoints/
+│   │       │   ├── __init__.py
+│   │       │   ├── auth.py    # Auth endpoint'leri
+│   │       │   └── todos.py   # Todo endpoint'leri
+│   │       └── api.py         # Router'ları birleştir
+│   │
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── config.py          # Ayarlar (SECRET_KEY, DATABASE_URL)
+│   │   └── security.py        # JWT işlemleri (create_token, verify_token)
+│   │
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── user.py            # SQLAlchemy User model
+│   │   └── todo.py            # SQLAlchemy Todo model
+│   │
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── user.py            # Pydantic schemas (UserCreate, UserResponse)
+│   │   └── todo.py            # Pydantic schemas (TodoCreate, TodoUpdate)
+│   │
+│   ├── crud/
+│   │   ├── __init__.py
+│   │   ├── user.py            # User CRUD işlemleri
+│   │   └── todo.py            # Todo CRUD işlemleri
+│   │
+│   └── db/
+│       ├── __init__.py
+│       ├── base.py            # Base model
+│       ├── session.py         # Database session
+│       └── init_db.py         # İlk migration
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_auth.py
+│   └── test_todos.py
+│
+├── requirements.txt
+├── .env
+└── README.md
+
+
+

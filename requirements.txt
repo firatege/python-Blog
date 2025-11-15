@@ -1,0 +1,37 @@
+# Core
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# Database
+sqlalchemy[asyncio]==2.0.43
+alembic==1.17.1
+asyncpg==0.30.0
+
+# Validation
+pydantic==2.12.3
+pydantic-settings==2.10.1
+
+# Auth
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+
+# Utils
+python-dotenv==1.1.0
+
+# Email (Optional - gelecekte kullanılabilir)
+# fastapi-mail==1.4.1
+
+# Redis (Optional - caching için)
+# redis==5.2.0
+# celery==5.4.0
+
+# Testing (dev)
+pytest==8.4.2
+pytest-asyncio==0.24.0
+httpx==0.28.1
+pytest-cov==6.0.0  # Coverage raporu için
+pytest-xdist==3.6.1  # Parallel test için (opsiyonel)
+pytest-html==4.1.1  # HTML rapor için (opsiyonel)
+
+
